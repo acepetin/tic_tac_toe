@@ -116,7 +116,7 @@ def main():
                     print(result)
                     save_result(result)
                     running = False
-            current_player = 'O' if current_player == 'X' else 'X'
+                current_player = 'O' if current_player == 'X' else 'X'
 
             draw_figures(game.board)
         pygame.display.update()
